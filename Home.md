@@ -190,7 +190,7 @@ Anf finally add a plugin.min.js to the tinyMCE/plugins/openmanager folder
 
 ## How to activate it
 
-   $('#your_textarea').tinymce({
+    $('#your_textarea').tinymce({
       script_url: 'tinymce/tinymce.min.js',
       plugins: [
           "openmanager .......any other plugins you want"
