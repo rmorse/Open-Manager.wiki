@@ -106,4 +106,6 @@ and in the encodeexplorer.php:
 This change will fix:
 
     BUGFIX
-    o on non windows server platforms lowercasing filenames is NOT a good idea! so img.jpg != IMG.jpg Thus images that contained upper case letters were shown as not broken url images
+    o on non windows server platforms lowercasing filenames is NOT a good idea! 
+      so img.jpg != IMG.jpg Thus images that contained upper case letters were 
+      shown as not broken url images
