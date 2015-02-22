@@ -205,4 +205,6 @@ Anf finally add a plugin.min.js to the tinyMCE/plugins/openmanager folder
     });
 
 VOILA DONE ;)
+
+PS: I am using the JQuery tineMCE version. If you use the js only you'll have to adapt the init section accordingly.
     
